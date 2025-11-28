@@ -1,0 +1,88 @@
+{
+  "players": [
+    {
+      "player_id": 1,
+      "name": "string"
+    },
+    {
+      "player_id": 2,
+      "name": "Joao"
+    },
+    {
+      "player_id": "e7d46a0e",
+      "name": "João"
+    },
+    {
+      "player_id": "857748a3",
+      "name": "Flavio"
+    }
+  ],
+  "games": [
+    {
+      "player_id": 2,
+      "player_move": "PEDRA",
+      "cpu_move": "PEDRA",
+      "result": "DRAW"
+    },
+    {
+      "player_id": 2,
+      "player_move": "PEDRA",
+      "cpu_move": "TESOURA",
+      "result": "WIN"
+    },
+    {
+      "player_id": 2,
+      "player_move": "PEDRA",
+      "cpu_move": "TESOURA",
+      "result": "WIN"
+    },
+    {
+      "player_id": 2,
+      "player_move": "PEDRA",
+      "cpu_move": "PAPEL",
+      "result": "LOSE"
+    },
+    {
+      "player_id": 2,
+      "player_move": "PEDRA",
+      "cpu_move": "PEDRA",
+      "result": "DRAW"
+    },
+    {
+      "game_id": "a5d57f30",
+      "player_id": "e7d46a0e",
+      "player_name": "João",
+      "player_move": "PEDRA",
+      "cpu_move": "PAPEL",
+      "result": "LOSE",
+      "timestamp": "0.0"
+    },
+    {
+      "game_id": "823fd19a",
+      "player_id": "e7d46a0e",
+      "player_name": "João",
+      "player_move": "TESOURA",
+      "cpu_move": "TESOURA",
+      "result": "DRAW",
+      "timestamp": "0.0"
+    },
+    {
+      "game_id": "6bc55f4a",
+      "player_id": "857748a3",
+      "player_name": "Flavio",
+      "player_move": "PEDRA",
+      "cpu_move": "PAPEL",
+      "result": "LOSE",
+      "timestamp": "0.0"
+    },
+    {
+      "game_id": "f17841a5",
+      "player_id": "857748a3",
+      "player_name": "Flavio",
+      "player_move": "TESOURA",
+      "cpu_move": "PAPEL",
+      "result": "WIN",
+      "timestamp": "0.0"
+    }
+  ]
+}

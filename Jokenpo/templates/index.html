@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Jokenpô Flash Game</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Tela de Início -->
+        <div id="start-screen" class="screen active">
+            <div class="game-title">
+                <h1>🎮 JOKENPÔ FLASH</h1>
+                <p>O clássico Pedra, Papel e Tesoura!</p>
+            </div>
+
+            <div class="player-setup">
+                <input type="text" id="player-name" placeholder="Digite seu nome" maxlength="20">
+                <button onclick="createPlayer()" class="btn-primary">Começar Jogo!</button>
+            </div>
+
+            <div class="character">
+                <div class="cpu-character">🤖</div>
+                <div class="vs">VS</div>
+                <div class="player-character">😎</div>
+            </div>
+        </div>
+
+        <!-- Tela do Jogo -->
+        <div id="game-screen" class="screen">
+            <div class="game-header">
+                <h2>Olá, <span id="current-player">Jogador</span>!</h2>
+                <div class="score-display">
+                    <span>🎯 Vitórias: <span id="wins">0</span></span>
+                    <span>💔 Derrotas: <span id="losses">0</span></span>
+                    <span>🤝 Empates: <span id="draws">0</span></span>
+                </div>
+            </div>
+
+            <div class="battle-area">
+                <div class="player-side">
+                    <h3>VOCÊ</h3>
+                    <div class="move-display" id="player-move">❓</div>
+                    <div class="move-name" id="player-move-name">Escolha sua jogada</div>
+                </div>
+
+                <div class="vs-area">
+                    <div class="vs-animated">VS</div>
+                    <div class="result-display" id="result-message"></div>
+                    <button onclick="playAgain()" class="btn-play-again" style="display: none;">
+                        Jogar Novamente!
+                    </button>
+                </div>
+
+                <div class="cpu-side">
+                    <h3>COMPUTADOR</h3>
+                    <div class="move-display" id="cpu-move">❓</div>
+                    <div class="move-name" id="cpu-move-name">Pensando...</div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="move-btn" onclick="makeMove('PEDRA')">
+                    <div class="move-icon">✊</div>
+                    <div class="move-label">PEDRA</div>
+                </button>
+
+                <button class="move-btn" onclick="makeMove('PAPEL')">
+                    <div class="move-icon">✋</div>
+                    <div class="move-label">PAPEL</div>
+                </button>
+
+                <button class="move-btn" onclick="makeMove('TESOURA')">
+                    <div class="move-icon">✌️</div>
+                    <div class="move-label">TESOURA</div>
+                </button>
+            </div>
+
+            <div class="game-footer">
+                <button onclick="showScoreboard()" class="btn-secondary">📊 Ver Placar</button>
+                <button onclick="resetGame()" class="btn-secondary">🔄 Novo Jogador</button>
+            </div>
+        </div>
+
+        <!-- Tela de Placar -->
+        <div id="scoreboard-screen" class="screen">
+            <div class="scoreboard-header">
+                <h2>🏆 PLACAR GERAL</h2>
+                <button onclick="backToGame()" class="btn-primary">← Voltar ao Jogo</button>
+            </div>
+
+            <div id="scoreboard-content" class="scoreboard-content">
+                <!-- Placar será carregado aqui -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
